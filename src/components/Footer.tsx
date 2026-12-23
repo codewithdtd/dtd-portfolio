@@ -16,7 +16,7 @@ export default function Footer() {
               <span>Contact</span>
             </h2>
             <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-              For Software Tester or QA opportunities, reach me by email or on LinkedIn.
+              For Full-Stack Developer or Software Tester opportunities, reach me by email or on LinkedIn.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
