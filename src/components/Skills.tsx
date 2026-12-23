@@ -1,12 +1,12 @@
-import { Code2, Database, Layers, type LucideIcon, Wrench, Sparkles, Terminal } from 'lucide-react';
+import { ClipboardCheck, Code2, Database, type LucideIcon, Wrench } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import { skills } from '../data/portfolio';
 
 const categoryIcons: Record<string, LucideIcon> = {
-  'Programming Languages': Code2,
-  'Frameworks & Technologies': Layers,
-  'Databases & Cloud': Database,
-  'Tools & Platforms': Wrench,
+  'Testing Practices': ClipboardCheck,
+  'Testing Tools': Wrench,
+  'Languages & Frameworks': Code2,
+  'Databases & Version Control': Database,
 };
 
 export default function Skills() {
@@ -28,8 +28,8 @@ export default function Skills() {
             
             {/* Center Core Hub */}
             <div className="skill-radar-core relative z-10 flex h-24 w-24 flex-col items-center justify-center rounded-2xl border border-sky-400/30 bg-gradient-to-br from-slate-800/80 to-slate-950/90 shadow-[0_0_30px_rgba(56,189,248,0.35)] backdrop-blur-md">
-              <Terminal size={28} className="text-cyan-300" />
-              <span className="mt-1 text-[11px] font-bold tracking-widest uppercase text-sky-200">Dev Stack</span>
+              <ClipboardCheck size={28} className="text-cyan-300" />
+              <span className="mt-1 text-[11px] font-bold tracking-widest uppercase text-sky-200">QA</span>
             </div>
 
             {/* Orbiting Tech Badges */}
@@ -57,18 +57,9 @@ export default function Skills() {
 
         {/* Right column: Skill Cards */}
         <div>
-          {/* Section Sub-badge */}
-          <div className="reveal mb-3 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-950/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-300 backdrop-blur-md">
-            <Sparkles size={13} className="text-cyan-400" />
-            <span>Technical Capabilities</span>
-          </div>
-
           <h2 className="panel-title reveal mb-4">
-            <span>Core</span> Skills & Technologies
+            <span>Testing</span> Skills & Tools
           </h2>
-          <p className="reveal mb-8 max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Proficient in modern full-stack development, architecting scalable architectures, crafting intuitive UI/UX, and deploying resilient backends.
-          </p>
 
           <div className="grid gap-4 sm:grid-cols-2">
             {skills.map((group) => {

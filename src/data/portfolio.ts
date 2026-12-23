@@ -1,16 +1,14 @@
 export const personalInfo = {
   name: 'Do Thanh Dat',
-  title: 'Fullstack Developer',
-  tagline: 'Whatever the mind can conceive and believe, it can achieve - Napoleon Hill',
+  title: 'Software Tester',
   email: 'dtdat201202@gmail.com',
   location: 'Ho Chi Minh City, Vietnam',
-  availability: 'Open to opportunities',
-  yearsExperience: '2+',
-  bio: `Fullstack Developer dedicated to turning complex ideas into high-performance web applications. 
-  My core expertise spans modern tech stacks (React, Vue, Node.js, Laravel) and database management (MySQL, MongoDB). I take ownership of larger functional areas, from designing secure API structures to deploying scalable setups on AWS and automating CI/CD workflows.  Driven by a growth mindset and a proactive attitude, I look forward to contributing to global, innovative engineering teams and creating meaningful digital solutions.`,
-  heroBio: 'I build responsive full-stack web apps with React, Vue, Node.js, Laravel, and cloud-ready database workflows.',
+  availability: 'Open to QA roles',
+  yearsExperience: '2',
+  bio: 'I design test cases, test web applications and REST APIs, and automate end-to-end tests with Cypress. Two years in full-stack development help me investigate defects across the frontend and backend.',
   social: {
     linkedin: 'https://linkedin.com/in/dothanhdat02',
+    github: 'https://github.com/codewithdtd',
   },
 };
 
@@ -21,25 +19,21 @@ export interface SkillCategory {
 
 export const skills: SkillCategory[] = [
   {
-    category: 'Programming Languages',
-    skills: ['JavaScript', 'TypeScript', 'PHP', 'Python'],
+    category: 'Testing Practices',
+    skills: ['Manual Testing', 'Functional Testing', 'Test Planning', 'Test Case Design', 'Test Matrices', 'Test Execution', 'API Testing', 'Defect Investigation', 'Fix Verification'],
   },
   {
-    category: 'Frameworks & Technologies',
-    skills: ['Vue.js', 'React.js', 'Node.js (Express.js, FeatherJS)', 'FastAPI', 'Laravel', 'Bootstrap', 'Socket.IO', 'Redux', 'Pinia'],
+    category: 'Testing Tools',
+    skills: ['Cypress (E2E)', 'Postman (API)', 'Vitest (Unit Testing)'],
   },
   {
-    category: 'Databases & Cloud',
-    skills: ['MongoDB', 'MySQL', 'Supabase', 'AWS (EC2, S3)'],
+    category: 'Languages & Frameworks',
+    skills: ['JavaScript', 'TypeScript', 'PHP', 'React', 'Vue.js', 'Node.js', 'Laravel'],
   },
   {
-    category: 'Tools & Platforms',
-    skills: ['Git', 'PM2', 'Figma', 'Drupal', 'Lovable'],
+    category: 'Databases & Version Control',
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Git'],
   },
-  // {
-  //   category: 'Soft Skills',
-  //   skills: ['Problem-solving', 'Research', 'Teamwork', 'Presentation', 'Self-learning'],
-  // },
 ];
 
 export interface Project {
@@ -108,55 +102,62 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    role: 'Full Stack Developer',
-    company: 'OTG Lab Vietnam',
-    period: 'Oct 2025 - Present',
+    role: 'Software Tester (Development Support)',
+    company: 'OTG Lab Pte Ltd (formerly Corsiva Lab)',
+    period: 'Oct 2025 – Nov 2026',
     location: 'Ho Chi Minh City, Vietnam',
-    summary: 'Lead full-stack engineering across core enterprise platforms, focusing on scalable real-time audio processing pipelines, high-availability microservices, and automated cloud infrastructure.',
     subProjects: [
       {
-        title: 'EdTech Audio Processing & Analytics Web Application',
-        category: 'Audio Capture & Processing Platform',
-        description: 'Scalable educational assessment web application featuring continuous audio recording pipelines, automated analytical scoring, and interactive reporting dashboards.',
+        title: 'EdTech Audio Processing & Assessment Platform',
+        category: 'Manual Testing',
+        description: 'An educational assessment platform with audio recording, processing, and PDF reporting.',
         features: [
-          'Engineered a resilient audio capture pipeline with MediaRecorder, implementing client-side chunking, sequential upload, and retry mechanisms for long-running sessions up to 3 hours.',
-          'Configured 5 Laravel queue worker processes with Supervisor for asynchronous background processing, audio transcription, and analytical scoring pipelines.',
-          'Developed responsive React/TypeScript interfaces integrated with Laravel REST APIs, Supabase Auth, and WebSocket session control for real-time monitoring and single-device login enforcement.',
-          'Built interactive analytical dashboards with Chart.js and automated PDF/Excel reports visualizing assessment scores, speaking-time distribution, and performance metrics.',
-          'Accelerated frontend UI delivery speed by 30% using AI-assisted prototyping tools (Lovable/Supabase), and developed multi-format document preview modules (PDF/DOCX/TXT).'
+          'Designed test cases and test matrices for authentication, assessments, audio recording and upload, and PDF export.',
+          'Ran functional and end-to-end tests against business requirements and verified error handling and retries for audio processing.',
+          'Worked with QA to investigate frontend and backend defects in assessment and authentication workflows and implemented fixes using React, TypeScript, and Laravel.',
         ],
-        techStack: ['React', 'TypeScript', 'Laravel', 'PHP', 'PostgreSQL', 'Supabase', 'WebSockets', 'Chart.js', 'Supervisor', 'AI APIs']
+        techStack: ['React', 'TypeScript', 'Laravel', 'Supabase'],
       },
       {
-        title: 'Mobile App CMS & Backend Infrastructure',
-        category: 'CMS & Cloud Infrastructure',
-        description: 'High-availability backend architecture and Content Management System (CMS) powering mobile application features, admin workflows, and third-party media integrations.',
+        title: 'Mobile App CMS & Backend Services',
+        category: 'Manual, API & Unit Testing',
+        description: 'A content management system and backend services for a mobile app.',
         features: [
-          'Developed modular Vue.js CMS interfaces and Node.js/FeathersJS REST APIs for content management, live event tracking, and user notifications.',
-          'Integrated third-party APIs including YouTube, Vimeo, Eventbrite, and Brevo APIs with scheduled background cron jobs for automated multi-channel synchronization.',
-          'Diagnosed and resolved critical MongoDB replica-set synchronization failures (nodes stuck in recovering state) by restoring keyFile security configurations and quorum connectivity.',
-          'Deployed CMS and Node.js microservices on AWS EC2 using SSH and PM2 process manager, and executed zero-data-loss storage migration from MinIO to AWS S3.',
-          'Strengthened production security by integrating Rate Limiting, CAPTCHA bot mitigation, automated CI/CD via GitHub Actions, and Microsoft Graph API OneDrive integrations.'
+          'Designed and executed manual test cases for CMS features and administrative workflows.',
+          'Tested REST APIs and third-party integrations, checking response data and integration behavior.',
+          'Wrote and ran Vitest unit tests for business logic and helped investigate production database configuration and connectivity issues.',
         ],
-        techStack: ['Vue.js', 'Node.js (FeathersJS)', 'MongoDB', 'AWS (EC2, S3)', 'MinIO', 'PM2', 'GitHub Actions', 'Microsoft Graph API']
-      }
+        techStack: ['Vitest', 'Vue.js', 'Node.js', 'MongoDB'],
+      },
     ],
-    techStack: ['React', 'Vue.js', 'Node.js (FeathersJS)', 'Laravel', 'FastAPI', 'MongoDB', 'PostgreSQL', 'AWS (EC2, S3)', 'Supabase'],
   },
   {
-    role: 'Full Stack Developer',
-    company: 'Trancosmos Technology Vietnam',
-    period: 'Dec 2024 - Sep 2025',
+    role: 'Software Tester & Developer',
+    company: 'Transcosmos Technology Vietnam',
+    period: 'Sep 2024 – Sep 2025',
     location: 'Ho Chi Minh City, Vietnam',
-    summary: 'Contributed to enterprise web solutions and content management workflows within a cross-functional Agile engineering team.',
     achievements: [
-      'Developed and maintained backend services using Node.js, implementing RESTful APIs, authentication flows, and business logic to ensure secure and efficient data exchange with the VueJS front end.',
-      'Built custom backend modules in Drupal (PHP) and optimized database queries for better performance, integrating with Twig templates to deliver dynamic content.',
-      'Customized Drupal themes and developed server-side logic in PHP to support complex content workflows, deploying via Docker for consistent environments.',
-      'Integrated backend APIs with VueJS components, applying responsive design principles for enhanced user experience.',
-      'Implemented automated testing with Cypress to ensure stability across both backend API responses and frontend UI behavior.',
-      'Collaborated in an Agile 5-member team, managing sprint deliverables with Backlog and Git version control.',
+      'Designed test cases and test matrices from business requirements and performed functional testing on web interfaces, authentication flows, and REST APIs.',
+      'Wrote, ran, and maintained automated Cypress tests for critical frontend workflows and API endpoints.',
+      'Collaborated with QA and developers to investigate defects and verify fixes.',
     ],
-    techStack: ['Vue.js', 'Node.js', 'PHP', 'Drupal', 'MySQL', 'Docker', 'Cypress', 'Tailwind CSS'],
+    techStack: ['Cypress', 'Vue.js', 'Node.js'],
+  },
+  {
+    role: 'Frontend Developer Intern',
+    company: 'Pandobit',
+    period: 'Apr 2024 – Jul 2024',
+    achievements: [
+      'Built responsive React landing pages and integrated EmailJS contact forms with input validation and user feedback.',
+    ],
+    techStack: ['React', 'EmailJS'],
   },
 ];
+
+export const education = {
+  school: 'Can Tho University',
+  degree: 'Bachelor of Information Technology',
+  period: 'Sep 2020 – Dec 2024',
+  location: 'Can Tho, Vietnam',
+  gpa: '3.67/4.0',
+};

@@ -1,4 +1,4 @@
-import { ArrowDown, Linkedin, Mail, Sparkles, ExternalLink } from 'lucide-react';
+import { ArrowDown, Briefcase, Folder, Github, Linkedin, Mail } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 import meImg from '../data/avt.jpg';
 
@@ -34,38 +34,46 @@ export default function Hero() {
           </h1>
 
           <p className="mb-6 text-xl font-medium text-slate-300 sm:text-2xl">
-            Junior{' '}
             <span className="inline-block rounded-md bg-sky-400/10 px-2.5 py-0.5 font-semibold text-cyan-300 border border-sky-400/20">
               {personalInfo.title}
             </span>
           </p>
 
           <p className="mb-8 text-base leading-relaxed text-slate-400 sm:text-lg max-w-xl">
-            {personalInfo.tagline}
+            {personalInfo.bio}
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 lg:justify-start">
             <a
-              href="#projects"
+              href="#experience"
               className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 px-7 py-3.5 text-sm font-bold text-white shadow-[0_0_25px_rgba(14,165,233,0.35)] transition-all duration-300 hover:shadow-[0_0_35px_rgba(14,165,233,0.6)] hover:-translate-y-0.5 active:translate-y-0"
             >
-              <Sparkles size={16} className="transition-transform group-hover:rotate-12" />
-              <span>Explore Projects</span>
+              <Briefcase size={16} />
+              <span>View Experience</span>
             </a>
 
             <a
-              href="#experience"
+              href="#projects"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/60 px-6 py-3.5 text-sm font-semibold text-slate-200 backdrop-blur-md transition-all duration-300 hover:border-sky-400/50 hover:bg-slate-800/80 hover:text-white hover:-translate-y-0.5"
             >
-              <span>View Experience</span>
-              <ExternalLink size={15} className="text-slate-400" />
+              <Folder size={15} className="text-slate-400" />
+              <span>Personal Projects</span>
             </a>
           </div>
 
           {/* Social Links */}
           <div className="mt-10 flex items-center justify-center gap-3 lg:justify-start">
             <span className="text-xs uppercase tracking-widest text-slate-500 font-medium mr-1">Connect</span>
+            <a
+              href={personalInfo.social.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex h-11 w-11 items-center justify-center rounded-xl border border-slate-800 bg-slate-900/80 text-slate-400 backdrop-blur-md transition-all duration-300 hover:border-sky-400/60 hover:bg-sky-950/40 hover:text-sky-300 hover:scale-105 shadow-sm"
+              aria-label="GitHub"
+            >
+              <Github size={18} className="transition-transform group-hover:scale-110" />
+            </a>
             {linkedinUrl && (
               <a
                 href={linkedinUrl}

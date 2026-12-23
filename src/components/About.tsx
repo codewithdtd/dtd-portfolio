@@ -78,7 +78,7 @@ export default function About() {
                 </div>
                 <div>
                   <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Experience</p>
-                  <p className="text-sm font-semibold text-slate-100">{personalInfo.yearsExperience}+ years</p>
+                  <p className="text-sm font-semibold text-slate-100">{personalInfo.yearsExperience} years in development</p>
                 </div>
               </div>
 

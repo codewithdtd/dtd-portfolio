@@ -3,14 +3,14 @@ import {
   Calendar,
   CheckCircle2,
   Briefcase,
-  Sparkles,
+  GraduationCap,
   MapPin,
   FolderGit2,
   Radio,
   Server,
 } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import { experiences } from '../data/portfolio';
+import { education, experiences } from '../data/portfolio';
 
 export default function Experience() {
   const sectionRef = useScrollReveal();
@@ -23,18 +23,9 @@ export default function Experience() {
 
       <div className="panel-content max-w-5xl">
         <div className="mb-12">
-          {/* Section badge */}
-          <div className="reveal mb-3 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-950/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-300 backdrop-blur-md">
-            <Sparkles size={13} className="text-cyan-400" />
-            <span>Career Milestones</span>
-          </div>
-
           <h2 className="panel-title reveal">
-            <span>Work</span> Experience & Journey
+            <span>Work</span> Experience
           </h2>
-          <p className="reveal mt-3 max-w-2xl text-sm text-slate-400 sm:text-base">
-            Professional journey, production engineering achievements, and scalable web solutions delivered for agile teams.
-          </p>
         </div>
 
         {/* Timeline List */}
@@ -42,10 +33,10 @@ export default function Experience() {
           {experiences.map((exp, index) => (
             <article
               key={`${exp.company}-${index}`}
-              className="interactive-card reveal relative ml-10 rounded-2xl border border-slate-700/60 bg-gradient-to-b from-slate-800/60 to-slate-900/80 p-6 shadow-[0_10px_35px_rgba(2,8,23,0.3)] backdrop-blur-xl transition-all duration-300 hover:border-sky-400/40 sm:ml-14 sm:p-7"
+              className="interactive-card reveal relative ml-10 rounded-2xl border border-slate-700/60 bg-gradient-to-b from-slate-800/60 to-slate-900/80 p-4 shadow-[0_10px_35px_rgba(2,8,23,0.3)] backdrop-blur-xl transition-all duration-300 hover:border-sky-400/40 sm:ml-14 sm:p-7"
             >
               {/* Timeline Indicator Pin */}
-              <div className="absolute -left-10 top-7 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full border-2 border-sky-400 bg-slate-950 text-cyan-300 shadow-[0_0_15px_rgba(56,189,248,0.8)] sm:-left-14 sm:h-8 sm:w-8">
+              <div className="absolute -left-6 top-7 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full border-2 border-sky-400 bg-slate-950 text-cyan-300 shadow-[0_0_15px_rgba(56,189,248,0.8)] sm:-left-8 sm:h-8 sm:w-8">
                 <Briefcase size={14} className="text-sky-300" />
               </div>
 
@@ -67,7 +58,7 @@ export default function Experience() {
                   </div>
                 </div>
 
-                <div className="experience-period flex w-fit items-center gap-2 rounded-full border border-sky-400/25 bg-sky-950/40 px-3.5 py-1.5 text-xs font-semibold text-sky-200 backdrop-blur-md shadow-sm">
+                <div className="experience-period flex w-fit shrink-0 items-center gap-2 rounded-full border border-sky-400/25 bg-sky-950/40 px-3.5 py-1.5 text-xs font-semibold text-sky-200 backdrop-blur-md shadow-sm">
                   <Calendar size={13} className="text-cyan-400" />
                   <span>{exp.period}</span>
                 </div>
@@ -85,11 +76,11 @@ export default function Experience() {
                 <div className="mb-6 space-y-4">
                   <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-400">
                     <FolderGit2 size={15} className="text-cyan-400" />
-                    <span>Production Projects & Core Initiatives</span>
+                    <span>Projects Tested</span>
                   </div>
 
                   <div className="space-y-4">
-                    {exp.subProjects.map((project, pIdx) => {
+                    {exp.subProjects.map((project) => {
                       const isAudioProject = project.title.toLowerCase().includes('audio');
 
                       return (
@@ -121,10 +112,7 @@ export default function Experience() {
                           </p>
 
                           {/* Key Technical Features / Achievements */}
-                          <div className="mb-4 space-y-2">
-                            <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                              Technical Deliverables & Key Impact:
-                            </p>
+                          <div className="mb-4">
                             <ul className="space-y-2">
                               {project.features.map((feature, fIdx) => (
                                 <li key={fIdx} className="flex items-start gap-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
@@ -189,6 +177,26 @@ export default function Experience() {
             </article>
           ))}
         </div>
+
+        <section aria-labelledby="education-heading" className="mt-14">
+          <h2 id="education-heading" className="panel-title reveal mb-6">
+            <span>Education</span>
+          </h2>
+          <article className="interactive-card reveal flex flex-wrap items-start justify-between gap-4 rounded-2xl border border-slate-700/60 bg-gradient-to-b from-slate-800/60 to-slate-900/80 p-5 sm:p-7">
+            <div className="flex items-start gap-3">
+              <GraduationCap size={23} className="mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" />
+              <div>
+                <h3 className="text-lg font-bold text-white">{education.school}</h3>
+                <p className="mt-1 text-sm text-slate-300">{education.degree}</p>
+                <p className="mt-2 text-sm text-slate-400">GPA {education.gpa} · {education.location}</p>
+              </div>
+            </div>
+            <p className="experience-period flex w-fit items-center gap-2 rounded-full border border-sky-400/25 bg-sky-950/40 px-3.5 py-1.5 text-xs font-semibold text-sky-200">
+              <Calendar size={13} className="text-cyan-400" aria-hidden="true" />
+              {education.period}
+            </p>
+          </article>
+        </section>
       </div>
     </section>
   );
