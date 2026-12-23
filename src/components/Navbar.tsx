@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Briefcase, Folder, GraduationCap, Home, Mail, Menu, Moon, Sun, X } from 'lucide-react';
+import { Briefcase, ClipboardCheck, Folder, Home, Mail, Menu, Moon, Sun, X } from 'lucide-react';
 
 type NavbarProps = {
   theme: 'dark' | 'light';
@@ -8,8 +8,8 @@ type NavbarProps = {
 
 const navLinks = [
   { label: 'Home', href: '#home', icon: Home },
-  { label: 'Skills', href: '#skills', icon: Briefcase },
-  { label: 'Experience', href: '#experience', icon: GraduationCap },
+  { label: 'Skills', href: '#skills', icon: ClipboardCheck },
+  { label: 'Experience', href: '#experience', icon: Briefcase },
   { label: 'Projects', href: '#projects', icon: Folder },
   { label: 'Contact', href: '#contact', icon: Mail },
 ];

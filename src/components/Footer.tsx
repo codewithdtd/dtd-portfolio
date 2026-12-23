@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin, Sparkles, Send } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, Send } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 
 export default function Footer() {
@@ -12,16 +12,11 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           {/* Left: Headline & Introduction */}
           <div>
-            <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-950/40 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-300 backdrop-blur-md">
-              <Sparkles size={13} className="text-cyan-400" />
-              <span>Get In Touch</span>
-            </div>
-
             <h2 className="panel-title mb-4">
-              <span>Let's Build</span> Something Great
+              <span>Contact</span>
             </h2>
             <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-              I am open to new job opportunities, collaborations, and discussions about modern web development. Feel free to reach out via email or LinkedIn.
+              For Software Tester or QA opportunities, reach me by email or on LinkedIn.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -33,9 +28,6 @@ export default function Footer() {
                 <span>Send a Message</span>
               </a>
 
-              <span className="text-xs text-slate-400 font-medium">
-                Typically replies within 24 hours
-              </span>
             </div>
           </div>
 
@@ -73,7 +65,7 @@ export default function Footer() {
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Social Profiles</span>
               <div className="flex items-center gap-3">
                 <a
-                  href="https://github.com/codewithdtd"
+                  href={personalInfo.social.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-800/80 text-slate-300 transition-all duration-300 hover:border-sky-400/60 hover:text-cyan-300 hover:scale-105"

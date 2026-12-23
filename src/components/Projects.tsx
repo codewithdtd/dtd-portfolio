@@ -1,4 +1,4 @@
-import { CheckCircle2, ExternalLink, Github, Sparkles, Layers } from 'lucide-react';
+import { CheckCircle2, ExternalLink, Github, Layers } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import { projects } from '../data/portfolio';
 
@@ -13,17 +13,9 @@ export default function Projects() {
 
       <div className="panel-content">
         <div className="mb-12 text-center">
-          <div className="reveal mb-3 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-950/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-300 backdrop-blur-md">
-            <Sparkles size={13} className="text-cyan-400" />
-            <span>Featured Works</span>
-          </div>
-
           <h2 className="panel-title reveal">
-            <span>Featured</span> Projects & Portfolio
+            <span>Personal</span> Projects
           </h2>
-          <p className="reveal mt-3 text-sm text-slate-400 max-w-xl mx-auto sm:text-base">
-            Showcase of independent full-stack engineering, production-grade applications, and interactive architectures.
-          </p>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
