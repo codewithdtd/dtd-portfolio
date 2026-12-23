@@ -1,11 +1,11 @@
 export const personalInfo = {
   name: 'Do Thanh Dat',
-  title: 'Software Tester',
+  title: 'Full-Stack Developer & Software Tester',
   email: 'dtdat201202@gmail.com',
   location: 'Ho Chi Minh City, Vietnam',
-  availability: 'Open to QA roles',
+  availability: 'Open to Developer and QA roles',
   yearsExperience: '2',
-  bio: 'I design test cases, test web applications and REST APIs, and automate end-to-end tests with Cypress. Two years in full-stack development help me investigate defects across the frontend and backend.',
+  bio: 'I build web apps and REST APIs with React, Vue.js, Node.js, and Laravel. I also design test cases, test web and API workflows, and automate end-to-end checks with Cypress.',
   social: {
     linkedin: 'https://linkedin.com/in/dothanhdat02',
     github: 'https://github.com/codewithdtd',
@@ -19,20 +19,20 @@ export interface SkillCategory {
 
 export const skills: SkillCategory[] = [
   {
-    category: 'Testing Practices',
-    skills: ['Manual Testing', 'Functional Testing', 'Test Planning', 'Test Case Design', 'Test Matrices', 'Test Execution', 'API Testing', 'Defect Investigation', 'Fix Verification'],
-  },
-  {
-    category: 'Testing Tools',
-    skills: ['Cypress (E2E)', 'Postman (API)', 'Vitest (Unit Testing)'],
-  },
-  {
     category: 'Languages & Frameworks',
     skills: ['JavaScript', 'TypeScript', 'PHP', 'React', 'Vue.js', 'Node.js', 'Laravel'],
   },
   {
+    category: 'Testing Practices',
+    skills: ['Manual Testing', 'Functional Testing', 'Test Planning', 'Test Case Design', 'Test Matrices', 'Test Execution', 'API Testing', 'Defect Investigation', 'Fix Verification'],
+  },
+  {
     category: 'Databases & Version Control',
     skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Git'],
+  },
+  {
+    category: 'Testing Tools',
+    skills: ['Cypress (E2E)', 'Postman (API)', 'Vitest (Unit Testing)'],
   },
 ];
 
@@ -109,22 +109,24 @@ export const experiences: Experience[] = [
     subProjects: [
       {
         title: 'EdTech Audio Processing & Assessment Platform',
-        category: 'Manual Testing',
+        category: 'Full-Stack Development & Manual Testing',
         description: 'An educational assessment platform with audio recording, processing, and PDF reporting.',
         features: [
+          'Built React and TypeScript interfaces backed by Laravel REST APIs and Supabase Auth, and implemented chunked audio uploads with retries.',
           'Designed test cases and test matrices for authentication, assessments, audio recording and upload, and PDF export.',
           'Ran functional and end-to-end tests against business requirements and verified error handling and retries for audio processing.',
-          'Worked with QA to investigate frontend and backend defects in assessment and authentication workflows and implemented fixes using React, TypeScript, and Laravel.',
+          'Investigated and fixed frontend and backend defects in assessment and authentication workflows with QA.',
         ],
         techStack: ['React', 'TypeScript', 'Laravel', 'Supabase'],
       },
       {
         title: 'Mobile App CMS & Backend Services',
-        category: 'Manual, API & Unit Testing',
+        category: 'CMS Development & Testing',
         description: 'A content management system and backend services for a mobile app.',
         features: [
+          'Developed Vue.js CMS interfaces and Node.js REST APIs for content management, live events, and user notifications.',
           'Designed and executed manual test cases for CMS features and administrative workflows.',
-          'Tested REST APIs and third-party integrations, checking response data and integration behavior.',
+          'Integrated third-party APIs and tested response data and integration behavior.',
           'Wrote and ran Vitest unit tests for business logic and helped investigate production database configuration and connectivity issues.',
         ],
         techStack: ['Vitest', 'Vue.js', 'Node.js', 'MongoDB'],
@@ -137,6 +139,7 @@ export const experiences: Experience[] = [
     period: 'Sep 2024 – Sep 2025',
     location: 'Ho Chi Minh City, Vietnam',
     achievements: [
+      'Developed Node.js endpoints and authentication flows, and integrated REST APIs into the Vue.js frontend.',
       'Designed test cases and test matrices from business requirements and performed functional testing on web interfaces, authentication flows, and REST APIs.',
       'Wrote, ran, and maintained automated Cypress tests for critical frontend workflows and API endpoints.',
       'Collaborated with QA and developers to investigate defects and verify fixes.',

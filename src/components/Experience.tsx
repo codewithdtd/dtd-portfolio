@@ -76,7 +76,7 @@ export default function Experience() {
                 <div className="mb-6 space-y-4">
                   <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-400">
                     <FolderGit2 size={15} className="text-cyan-400" />
-                    <span>Projects Tested</span>
+                    <span>Work Projects</span>
                   </div>
 
                   <div className="space-y-4">
@@ -89,7 +89,7 @@ export default function Experience() {
                           className="group/sub relative rounded-xl border border-slate-700/60 bg-slate-950/50 p-5 backdrop-blur-md transition-all duration-300 hover:border-sky-400/40 hover:bg-slate-900/60 sm:p-6"
                         >
                           {/* Sub-project Header */}
-                          <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
                             <div className="flex items-center gap-3">
                               <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg border border-sky-400/30 bg-sky-950/70 text-cyan-300 shadow-sm">
                                 {isAudioProject ? <Radio size={16} /> : <Server size={16} />}

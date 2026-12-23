@@ -20,7 +20,7 @@ export default function Skills() {
 
       <div className="panel-content grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
         {/* Left column: Tech Radar / Visual Orbit Showcase */}
-        <div className="reveal hidden min-h-[22rem] items-center justify-center lg:flex">
+        <div aria-hidden="true" className="reveal hidden min-h-[22rem] items-center justify-center lg:flex">
           <div className="relative flex h-80 w-80 items-center justify-center">
             {/* Concentric subtle radar rings */}
             <div className="skill-radar-ring absolute h-72 w-72 rounded-full border border-sky-400/15" />
@@ -28,8 +28,10 @@ export default function Skills() {
             
             {/* Center Core Hub */}
             <div className="skill-radar-core relative z-10 flex h-24 w-24 flex-col items-center justify-center rounded-2xl border border-sky-400/30 bg-gradient-to-br from-slate-800/80 to-slate-950/90 shadow-[0_0_30px_rgba(56,189,248,0.35)] backdrop-blur-md">
-              <ClipboardCheck size={28} className="text-cyan-300" />
-              <span className="mt-1 text-[11px] font-bold tracking-widest uppercase text-sky-200">QA</span>
+              <div className="flex items-center gap-2 text-cyan-300">
+                <Code2 size={21} />
+                <ClipboardCheck size={21} />
+              </div>
             </div>
 
             {/* Orbiting Tech Badges */}
@@ -58,7 +60,7 @@ export default function Skills() {
         {/* Right column: Skill Cards */}
         <div>
           <h2 className="panel-title reveal mb-4">
-            <span>Testing</span> Skills & Tools
+            <span>Development</span> & Testing Skills
           </h2>
 
           <div className="grid gap-4 sm:grid-cols-2">
