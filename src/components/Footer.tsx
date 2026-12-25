@@ -16,7 +16,7 @@ export default function Footer() {
               <span>Contact</span>
             </h2>
             <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-              For Full-Stack Developer or Software Tester opportunities, reach me by email or on LinkedIn.
+              For Full-Stack Developer opportunities or web development collaborations, reach me by email or on LinkedIn.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -90,9 +90,6 @@ export default function Footer() {
         {/* Subfooter */}
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-8 text-xs text-slate-400 sm:flex-row">
           <p>© {new Date().getFullYear()} {personalInfo.name}. All rights reserved.</p>
-          <p className="flex items-center gap-1.5">
-            Designed & Engineered with <span className="text-cyan-400">React</span> & <span className="text-sky-400">Tailwind CSS</span>
-          </p>
         </div>
       </div>
     </footer>

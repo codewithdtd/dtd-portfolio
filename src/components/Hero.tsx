@@ -34,13 +34,14 @@ export default function Hero() {
           </h1>
 
           <p className="mb-6 text-xl font-medium text-slate-300 sm:text-2xl">
+            Junior{' '}
             <span className="inline-block rounded-md bg-sky-400/10 px-2.5 py-0.5 font-semibold text-cyan-300 border border-sky-400/20">
               {personalInfo.title}
             </span>
           </p>
 
           <p className="mb-8 text-base leading-relaxed text-slate-400 sm:text-lg max-w-xl">
-            {personalInfo.bio}
+            {personalInfo.heroBio}
           </p>
 
           {/* Action Buttons */}
