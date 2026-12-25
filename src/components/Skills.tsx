@@ -1,12 +1,12 @@
-import { ClipboardCheck, Code2, Database, type LucideIcon, Wrench } from 'lucide-react';
+import { Code2, Database, Layers, Terminal, type LucideIcon, Wrench } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import { skills } from '../data/portfolio';
 
 const categoryIcons: Record<string, LucideIcon> = {
-  'Testing Practices': ClipboardCheck,
-  'Testing Tools': Wrench,
-  'Languages & Frameworks': Code2,
-  'Databases & Version Control': Database,
+  'Programming Languages': Code2,
+  'Frameworks & Technologies': Layers,
+  'Databases & Cloud': Database,
+  'Tools & Platforms': Wrench,
 };
 
 export default function Skills() {
@@ -28,10 +28,8 @@ export default function Skills() {
             
             {/* Center Core Hub */}
             <div className="skill-radar-core relative z-10 flex h-24 w-24 flex-col items-center justify-center rounded-2xl border border-sky-400/30 bg-gradient-to-br from-slate-800/80 to-slate-950/90 shadow-[0_0_30px_rgba(56,189,248,0.35)] backdrop-blur-md">
-              <div className="flex items-center gap-2 text-cyan-300">
-                <Code2 size={21} />
-                <ClipboardCheck size={21} />
-              </div>
+              <Terminal size={28} className="text-cyan-300" />
+              <span className="mt-1 text-[11px] font-bold tracking-widest uppercase text-sky-200">Dev Stack</span>
             </div>
 
             {/* Orbiting Tech Badges */}
@@ -60,7 +58,7 @@ export default function Skills() {
         {/* Right column: Skill Cards */}
         <div>
           <h2 className="panel-title reveal mb-4">
-            <span>Development</span> & Testing Skills
+            <span>Core</span> Skills & Technologies
           </h2>
 
           <div className="grid gap-4 sm:grid-cols-2">
